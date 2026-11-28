@@ -4,6 +4,10 @@
 - <container_name> - containers.name in the resource file, e.g. client
 - <new_image> - the full name of the image, including the tag, e.g. stephengrider/multi-client:v5
 
+## Debugging nodes
+- ```kubectl debug node/<node_name> -it --image=busybox -- <command>``` - creates a debug pod on the node, useful for troubleshooting node issues
+- ```kubectl logs pod/<debug_pod_name>``` - shows the logs of the debug pod
+
 ## Managing resources
 - ```kubectl apply -f .``` - applies all configurations in the current directory
 - ```kubectl create -f .``` - creates all the configurations in the current directory
